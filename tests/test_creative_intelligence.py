@@ -54,7 +54,7 @@ def test_adapters_compile_cleanly() -> None:
 
 def test_provider_independent_registry_and_mock() -> None:
     reg = create_default_registry()
-    assert set(reg.list_providers()) == {"gemini", "openai", "fal", "local-comfyui", "anthropic-vision"}
+    assert set(reg.list_providers()) == {"hamzad-gateway", "gemini", "openai", "fal", "local-comfyui", "anthropic-vision"}
 
     mock_reg = ProviderRegistry()
     mock_reg.register(MockImageProvider())

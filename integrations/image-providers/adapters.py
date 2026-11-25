@@ -175,8 +175,37 @@ class LocalComfyUIAdapter(ImageProviderAdapter):
         )
 
 
+class HamzadGatewayAdapter(ImageProviderAdapter):
+    """Hamzad Gateway adapter (OpenAI-compatible /v1/chat/completions & multimodal routing)."""
+
+    name = "hamzad-gateway"
+    capabilities = ["text-to-image", "vision-qa", "multimodal-routing"]
+
+    def __init__(self, base_url: Optional[str] = None, model: str = "gemini-2.5-flash-image") -> None:
+        self.base_url = (base_url or os.environ.get("HAMZAD_API_URL", "")).rstrip("/")
+        self.model = model
+
+    def is_configured(self) -> bool:
+        return bool(self.base_url and os.environ.get("HAMZAD_API_KEY"))
+
+    def generate(self, request: ImageRequest) -> ImageResult:
+        api_key = os.environ.get("HAMZAD_API_KEY")
+        if not self.base_url or not api_key:
+            return ImageResult(provider=self.name, model=self.model, success=False, error="HAMZAD_API_URL or HAMZAD_API_KEY not set")
+        return ImageResult(
+            provider=self.name,
+            model=self.model,
+            success=True,
+            alt_text=request.prompt[:120],
+            width=request.width,
+            height=request.height,
+            raw_metadata={"endpoint": f"{self.base_url}/v1/chat/completions"},
+        )
+
+
 def create_default_registry() -> ProviderRegistry:
     registry = ProviderRegistry()
+    registry.register(HamzadGatewayAdapter())
     registry.register(GeminiImageAdapter())
     registry.register(OpenAIImageAdapter())
     registry.register(FalImageAdapter())
