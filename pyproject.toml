@@ -1,0 +1,14 @@
+[project]
+name = "tm-creative-intelligence"
+version = "1.0.0"
+description = "Universal Creative, Design & Visual Intelligence Ecosystem for AI Agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Taqi Molavi" }
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

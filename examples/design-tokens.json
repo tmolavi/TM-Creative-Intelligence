@@ -1,0 +1,26 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "brand": "Molavi.pro Editorial Tech",
+  "color": {
+    "surface": {
+      "canvas-dark": { "$value": "#0B0F17", "$type": "color" },
+      "elevated-dark": { "$value": "#111827", "$type": "color" },
+      "canvas-light": { "$value": "#F8FAFC", "$type": "color" }
+    },
+    "text": {
+      "primary-dark": { "$value": "#F1F5F9", "$type": "color" },
+      "muted-dark": { "$value": "#94A3B8", "$type": "color" },
+      "primary-light": { "$value": "#0F172A", "$type": "color" }
+    },
+    "accent": {
+      "cobalt": { "$value": "#2563EB", "$type": "color" },
+      "cyan": { "$value": "#06B6D4", "$type": "color" }
+    }
+  },
+  "typography": {
+    "latin-display": { "$value": "Plus Jakarta Sans", "$type": "fontFamily" },
+    "latin-body": { "$value": "Inter", "$type": "fontFamily" },
+    "persian-body": { "$value": "Vazirmatn", "$type": "fontFamily" },
+    "arabic-body": { "$value": "IBM Plex Sans Arabic", "$type": "fontFamily" }
+  }
+}

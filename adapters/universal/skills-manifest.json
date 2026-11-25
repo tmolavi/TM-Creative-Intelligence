@@ -1,0 +1,1059 @@
+{
+  "name": "TM-Creative-Intelligence",
+  "version": "1.0.0",
+  "total_skills": 32,
+  "skills": [
+    {
+      "id": "TM-CI-BRAND-AUDIT",
+      "name": "tm-ci-brand-audit",
+      "module": "brand-intelligence",
+      "version": "1.0.0",
+      "description": "Audits websites, decks, and social channels for visual brand consistency and multi-platform drift.",
+      "triggers": [
+        "brand audit",
+        "visual consistency",
+        "brand drift check"
+      ],
+      "inputs": [
+        "Brand DNA spec + sample URLs/screenshots/assets"
+      ],
+      "outputs": [
+        "Brand Consistency Scorecard + remediation list for off-brand colors, fonts, or imagery"
+      ],
+      "dependencies": [
+        "TM-CI-BRAND-DNA"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/brand-intelligence/tm-ci-brand-audit/SKILL.md"
+    },
+    {
+      "id": "TM-CI-BRAND-DNA",
+      "name": "tm-ci-brand-dna",
+      "module": "brand-intelligence",
+      "version": "1.0.0",
+      "description": "Extracts or authors comprehensive Brand Identity & Visual Guidelines for any external project or product.",
+      "triggers": [
+        "brand guidelines",
+        "brand identity",
+        "visual identity",
+        "brand dna"
+      ],
+      "inputs": [
+        "Company/product positioning, values, audience, and existing assets"
+      ],
+      "outputs": [
+        "Brand DNA Specification (Logo rules, Color system, Typography, Imagery style, Tone, Do/Don't)"
+      ],
+      "dependencies": [
+        "None"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/brand-intelligence/tm-ci-brand-dna/SKILL.md"
+    },
+    {
+      "id": "TM-CI-MOLAVI-BRAND-CONTEXT",
+      "name": "tm-ci-molavi-brand-context",
+      "module": "brand-intelligence",
+      "version": "1.0.0",
+      "description": "Applies Taqi Molavi / Molavi.pro visual identity exclusively to official TM & Molavi.pro deliverables.",
+      "triggers": [
+        "molavi brand",
+        "molavi.pro visual",
+        "tm brand dna"
+      ],
+      "inputs": [
+        "Official Molavi.pro article, repo asset, or TM ecosystem UI task"
+      ],
+      "outputs": [
+        "Molavi-aligned art direction, 16:9 editorial cover specs (7-10% safe padding), and typography rules"
+      ],
+      "dependencies": [
+        "standards/brand-guidelines/MOLAVI-BRAND-DNA.md"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/brand-intelligence/tm-ci-molavi-brand-context/SKILL.md"
+    },
+    {
+      "id": "TM-CI-ANTI-SLOP-GATE",
+      "name": "tm-ci-anti-slop-gate",
+      "module": "creative-qa",
+      "version": "1.0.0",
+      "description": "Detects and eliminates stereotypical AI design clichés before delivery.",
+      "triggers": [
+        "anti slop",
+        "generic ai design check",
+        "polish ui"
+      ],
+      "inputs": [
+        "Generated UI code, landing page, or visual prompt"
+      ],
+      "outputs": [
+        "Pass/Fail Anti-Slop Audit + concrete replacements for cliché patterns"
+      ],
+      "dependencies": [
+        "TM-CI-QUALITY-ENGINE"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Inspired by pbakaus/impeccable (Apache-2.0) & Leonxlnx/taste-skill (MIT)",
+      "source": "skills/creative-qa/tm-ci-anti-slop-gate/SKILL.md"
+    },
+    {
+      "id": "TM-CI-QUALITY-ENGINE",
+      "name": "tm-ci-quality-engine",
+      "module": "creative-qa",
+      "version": "1.0.0",
+      "description": "Scores any design, UI, or visual asset across the 12-dimension Creative Quality Rubric (0-10).",
+      "triggers": [
+        "creative quality",
+        "design review",
+        "score design",
+        "quality engine"
+      ],
+      "inputs": [
+        "Design artifact (code, wireframe, image, or layout)"
+      ],
+      "outputs": [
+        "12-Dimension Weighted Score Report (Pass >= 7.5/10) + prioritized improvement actions"
+      ],
+      "dependencies": [
+        "scripts/score_creative_quality.py"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/creative-qa/tm-ci-quality-engine/SKILL.md"
+    },
+    {
+      "id": "TM-CI-RTL-LTR-QA",
+      "name": "tm-ci-rtl-ltr-qa",
+      "module": "creative-qa",
+      "version": "1.0.0",
+      "description": "Validates bidirectional (RTL Persian/Arabic & LTR English/Turkish/Azerbaijani) UI and editorial layouts.",
+      "triggers": [
+        "rtl qa",
+        "bidi check",
+        "persian arabic ui qa",
+        "multilingual layout"
+      ],
+      "inputs": [
+        "Multilingual UI or content templates (fa, en, tr, az, ar)"
+      ],
+      "outputs": [
+        "RTL/LTR Parity Report verifying logical CSS, directional icons, and font line-heights"
+      ],
+      "dependencies": [
+        "standards/accessibility/WCAG-CREATIVE-STANDARDS.md"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Compatible with persian-modern-ui-ux",
+      "source": "skills/creative-qa/tm-ci-rtl-ltr-qa/SKILL.md"
+    },
+    {
+      "id": "TM-CI-COMPONENT-SYSTEM",
+      "name": "tm-ci-component-system",
+      "module": "design-engineering",
+      "version": "1.0.0",
+      "description": "Builds reusable, accessible React + TypeScript + Tailwind + shadcn/ui component architectures.",
+      "triggers": [
+        "component system",
+        "shadcn components",
+        "design system react",
+        "ui library"
+      ],
+      "inputs": [
+        "Design tokens + required UI primitives"
+      ],
+      "outputs": [
+        "Typed TypeScript/React components with variants (CVA), keyboard a11y, and Storybook/usage examples"
+      ],
+      "dependencies": [
+        "TM-CI-DESIGN-TOKENS",
+        "TM-CI-UX-ACCESSIBILITY"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/design-engineering/tm-ci-component-system/SKILL.md"
+    },
+    {
+      "id": "TM-CI-DESIGN-TOKENS",
+      "name": "tm-ci-design-tokens",
+      "module": "design-engineering",
+      "version": "1.0.0",
+      "description": "Generates W3C Design Tokens JSON, Tailwind CSS v4 @theme variables, and dark/light semantic palettes.",
+      "triggers": [
+        "design tokens",
+        "tailwind theme",
+        "css variables",
+        "color tokens"
+      ],
+      "inputs": [
+        "Brand palette, typography scale, spacing/radius preferences"
+      ],
+      "outputs": [
+        "tokens.json + globals.css (@theme) with semantic light/dark surfaces"
+      ],
+      "dependencies": [
+        "TM-CI-ART-DIRECTION"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/design-engineering/tm-ci-design-tokens/SKILL.md"
+    },
+    {
+      "id": "TM-CI-FIGMA-TO-CODE",
+      "name": "tm-ci-figma-to-code",
+      "module": "design-engineering",
+      "version": "1.0.0",
+      "description": "Translates Figma frames, auto-layout specs, and design variables into clean Next.js/Tailwind components.",
+      "triggers": [
+        "figma to code",
+        "figma implementation",
+        "design to development"
+      ],
+      "inputs": [
+        "Figma specs, exported JSON/tokens, or reference screenshots"
+      ],
+      "outputs": [
+        "Production React/TypeScript/Tailwind code matching spacing, tokens, and responsive behavior"
+      ],
+      "dependencies": [
+        "TM-CI-DESIGN-TOKENS",
+        "TM-CI-COMPONENT-SYSTEM"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/design-engineering/tm-ci-figma-to-code/SKILL.md"
+    },
+    {
+      "id": "TM-CI-FRONTEND-VISUAL-QA",
+      "name": "tm-ci-frontend-visual-QA",
+      "module": "design-engineering",
+      "version": "1.0.0",
+      "description": "Runs automated visual, DOM, layout, contrast, and responsive QA on implemented frontend code.",
+      "triggers": [
+        "frontend visual qa",
+        "visual regression",
+        "ui bug check",
+        "layout qa"
+      ],
+      "inputs": [
+        "Local dev URL or built Next.js/React components"
+      ],
+      "outputs": [
+        "Visual QA checklist results across desktop/mobile and RTL/LTR with concrete CSS/JSX fixes"
+      ],
+      "dependencies": [
+        "TM-CI-QUALITY-ENGINE"
+      ],
+      "providers": [
+        "provider-independent (Chrome DevTools / Playwright optional)"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/design-engineering/tm-ci-frontend-visual-QA/SKILL.md"
+    },
+    {
+      "id": "TM-CI-COMPETITIVE-VISUAL",
+      "name": "tm-ci-competitive-visual",
+      "module": "design-research",
+      "version": "1.0.0",
+      "description": "Performs visual positioning audits across competitors to identify differentiation opportunities.",
+      "triggers": [
+        "competitive visual audit",
+        "competitor design analysis",
+        "visual differentiation"
+      ],
+      "inputs": [
+        "2-5 competitor URLs or screenshots + client positioning"
+      ],
+      "outputs": [
+        "Competitive Visual Landscape Map + clear visual differentiation strategy"
+      ],
+      "dependencies": [
+        "TM-CI-REFERENCE-MINING"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/design-research/tm-ci-competitive-visual/SKILL.md"
+    },
+    {
+      "id": "TM-CI-REFERENCE-MINING",
+      "name": "tm-ci-reference-mining",
+      "module": "design-research",
+      "version": "1.0.0",
+      "description": "Gathers and deconstructs high-craft visual references into reusable structural and typographic patterns.",
+      "triggers": [
+        "design references",
+        "visual inspiration",
+        "reference mining"
+      ],
+      "inputs": [
+        "Domain, product category, and target aesthetic"
+      ],
+      "outputs": [
+        "Annotated Reference Matrix (3-5 references with layout, type, color, and interaction takeaways)"
+      ],
+      "dependencies": [
+        "None"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Inspired by Leonxlnx/taste-skill (MIT)",
+      "source": "skills/design-research/tm-ci-reference-mining/SKILL.md"
+    },
+    {
+      "id": "TM-CI-TREND-SYNTHESIS",
+      "name": "tm-ci-trend-synthesis",
+      "module": "design-research",
+      "version": "1.0.0",
+      "description": "Filters modern UI/visual trends by durability, accessibility, and production viability—rejecting short-lived gimmicks.",
+      "triggers": [
+        "design trends",
+        "trend synthesis",
+        "modern ui patterns"
+      ],
+      "inputs": [
+        "Product domain and target year/platform"
+      ],
+      "outputs": [
+        "Durable Pattern Brief distinguishing timeless craft from risky fads"
+      ],
+      "dependencies": [
+        "TM-CI-QUALITY-ENGINE"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/design-research/tm-ci-trend-synthesis/SKILL.md"
+    },
+    {
+      "id": "TM-CI-IMAGE-CONSISTENCY",
+      "name": "tm-ci-image-consistency",
+      "module": "image-intelligence",
+      "version": "1.0.0",
+      "description": "Maintains consistent visual style, palette, lighting, and character/object identity across multi-image series.",
+      "triggers": [
+        "consistent visuals",
+        "image series",
+        "brand visual series",
+        "consistent character"
+      ],
+      "inputs": [
+        "Series brief (N assets), anchor reference image or style DNA"
+      ],
+      "outputs": [
+        "Locked style seed/descriptor sheet + cohesive multi-image generation plan"
+      ],
+      "dependencies": [
+        "TM-CI-IMAGE-PROMPT-ENGINE",
+        "TM-CI-BRAND-DNA"
+      ],
+      "providers": [
+        "OpenAI | Google Gemini | Fal.ai | Local ComfyUI"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/image-intelligence/tm-ci-image-consistency/SKILL.md"
+    },
+    {
+      "id": "TM-CI-IMAGE-EDITING",
+      "name": "tm-ci-image-editing",
+      "module": "image-intelligence",
+      "version": "1.0.0",
+      "description": "Performs inpainting, outpainting, background removal, lighting correction, and upscaling workflows.",
+      "triggers": [
+        "edit image",
+        "inpainting",
+        "outpainting",
+        "background removal",
+        "upscale image"
+      ],
+      "inputs": [
+        "Source image path, edit mask/region, and target transformation"
+      ],
+      "outputs": [
+        "Edited/upscaled asset preserving original aspect ratio and color profile"
+      ],
+      "dependencies": [
+        "integrations/image-providers/adapters.py"
+      ],
+      "providers": [
+        "Fal.ai | OpenAI | Local ComfyUI"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/image-intelligence/tm-ci-image-editing/SKILL.md"
+    },
+    {
+      "id": "TM-CI-IMAGE-GENERATION",
+      "name": "tm-ci-image-generation",
+      "module": "image-intelligence",
+      "version": "1.0.0",
+      "description": "Generates editorial, product, and brand visuals via the provider-independent ImageProviderAdapter registry.",
+      "triggers": [
+        "generate image",
+        "text to image",
+        "editorial image",
+        "product photography"
+      ],
+      "inputs": [
+        "ImageRequest (prompt, aspect_ratio, width, height, output_format)"
+      ],
+      "outputs": [
+        "Web-optimized image file (.webp/.png) + dimensions + base descriptive alt text"
+      ],
+      "dependencies": [
+        "integrations/image-providers/adapters.py"
+      ],
+      "providers": [
+        "OpenAI | Google Gemini | Fal.ai | Local ComfyUI"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/image-intelligence/tm-ci-image-generation/SKILL.md"
+    },
+    {
+      "id": "TM-CI-IMAGE-PROMPT-ENGINE",
+      "name": "tm-ci-image-prompt-engine",
+      "module": "image-intelligence",
+      "version": "1.0.0",
+      "description": "Constructs structured, camera-and-lighting-aware image prompts without provider lock-in.",
+      "triggers": [
+        "image prompt",
+        "prompt engineering for images",
+        "cinematic prompt"
+      ],
+      "inputs": [
+        "Subject, art direction, aspect ratio, and target style"
+      ],
+      "outputs": [
+        "Provider-neutral structured prompt + negative prompt + seed/style parameters"
+      ],
+      "dependencies": [
+        "TM-CI-ART-DIRECTION"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Inspired by ArnavPuri/designskills (MIT) & flux-image-master",
+      "source": "skills/image-intelligence/tm-ci-image-prompt-engine/SKILL.md"
+    },
+    {
+      "id": "TM-CI-3D-CREATIVE",
+      "name": "tm-ci-3d-creative",
+      "module": "motion",
+      "version": "1.0.0",
+      "description": "Integrates lightweight 3D scenes, shaders, and interactive spatial visuals using Three.js or Spline.",
+      "triggers": [
+        "3d visual",
+        "threejs creative",
+        "spline scene",
+        "webgl ui"
+      ],
+      "inputs": [
+        "Scene concept and performance budget"
+      ],
+      "outputs": [
+        "Performance-budgeted 3D integration plan + lazy-loaded React wrapper"
+      ],
+      "dependencies": [
+        "TM-CI-QUALITY-ENGINE"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Compatible with threejs-* & spline-3d-integration",
+      "source": "skills/motion/tm-ci-3d-creative/SKILL.md"
+    },
+    {
+      "id": "TM-CI-MOTION-SYSTEM",
+      "name": "tm-ci-motion-system",
+      "module": "motion",
+      "version": "1.0.0",
+      "description": "Defines motion tokens, easing curves, duration budgets, and purposeful UI micro-interactions.",
+      "triggers": [
+        "motion design",
+        "ui animation",
+        "micro-interactions",
+        "motion tokens"
+      ],
+      "inputs": [
+        "UI interaction specs and brand personality"
+      ],
+      "outputs": [
+        "Motion token spec (durations 120-320ms, cubic-bezier curves) + CSS/Framer/Anime.js implementation"
+      ],
+      "dependencies": [
+        "TM-CI-UX-ACCESSIBILITY"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Compatible with animejs-animation & design-spells",
+      "source": "skills/motion/tm-ci-motion-system/SKILL.md"
+    },
+    {
+      "id": "TM-CI-STORYBOARD-VIDEO",
+      "name": "tm-ci-storyboard-video",
+      "module": "motion",
+      "version": "1.0.0",
+      "description": "Creates frame-by-frame storyboards, pacing scripts, and creative direction for short-form/product videos.",
+      "triggers": [
+        "storyboard",
+        "video creative direction",
+        "reels script",
+        "motion graphics plan"
+      ],
+      "inputs": [
+        "Video objective, duration (15s/30s/60s), aspect ratio (16:9 or 9:16)"
+      ],
+      "outputs": [
+        "Timecoded Storyboard Table (Scene, Visual, Motion, Typography Overlay, Audio Cue)"
+      ],
+      "dependencies": [
+        "TM-CI-ART-DIRECTION"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Compatible with TM-neural-hud-video-studio & manim-video",
+      "source": "skills/motion/tm-ci-storyboard-video/SKILL.md"
+    },
+    {
+      "id": "TM-CI-UX-ACCESSIBILITY",
+      "name": "tm-ci-ux-accessibility",
+      "module": "ui-ux",
+      "version": "1.0.0",
+      "description": "Audits and enforces WCAG 2.2 AA/AAA accessibility, keyboard navigation, ARIA semantics, and contrast ratios.",
+      "triggers": [
+        "accessibility audit",
+        "wcag 2.2",
+        "a11y check",
+        "contrast audit"
+      ],
+      "inputs": [
+        "HTML/JSX/CSS source or live DOM"
+      ],
+      "outputs": [
+        "WCAG 2.2 AA compliance report + accessible ARIA/focus/contrast patches"
+      ],
+      "dependencies": [
+        "standards/accessibility/WCAG-CREATIVE-STANDARDS.md"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/ui-ux/tm-ci-ux-accessibility/SKILL.md"
+    },
+    {
+      "id": "TM-CI-UX-ARCHITECTURE",
+      "name": "tm-ci-ux-architecture",
+      "module": "ui-ux",
+      "version": "1.0.0",
+      "description": "Designs information architecture, navigation hierarchies, task flows, and low-fidelity wireframes.",
+      "triggers": [
+        "information architecture",
+        "wireframe",
+        "user flow",
+        "sitemap ux"
+      ],
+      "inputs": [
+        "User journey map or product requirements"
+      ],
+      "outputs": [
+        "IA hierarchy, navigation tree, and ASCII/Mermaid wireframes with state matrices (empty, loading, error, success)"
+      ],
+      "dependencies": [
+        "TM-CI-UX-RESEARCH"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/ui-ux/tm-ci-ux-architecture/SKILL.md"
+    },
+    {
+      "id": "TM-CI-UX-AUDIT",
+      "name": "tm-ci-ux-audit",
+      "module": "ui-ux",
+      "version": "1.0.0",
+      "description": "Performs Nielsen heuristic evaluation, cognitive load analysis, and conversion-friction auditing on existing interfaces.",
+      "triggers": [
+        "ux audit",
+        "heuristic evaluation",
+        "usability review",
+        "cognitive load"
+      ],
+      "inputs": [
+        "Target URL, screenshots, or frontend component code"
+      ],
+      "outputs": [
+        "Severity-ranked UX Audit Report (Critical/Major/Minor) with concrete remediation diffs"
+      ],
+      "dependencies": [
+        "TM-CI-QUALITY-ENGINE"
+      ],
+      "providers": [
+        "provider-independent (optional vision-qa)"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Inspired by pbakaus/impeccable (Apache-2.0) & Nielsen Heuristics",
+      "source": "skills/ui-ux/tm-ci-ux-audit/SKILL.md"
+    },
+    {
+      "id": "TM-CI-UX-RESEARCH",
+      "name": "tm-ci-ux-research",
+      "module": "ui-ux",
+      "version": "1.0.0",
+      "description": "Synthesizes user research, personas, jobs-to-be-done, and user journey maps before UI design begins.",
+      "triggers": [
+        "user research",
+        "user journey map",
+        "persona design",
+        "jtbd"
+      ],
+      "inputs": [
+        "Product brief, target audience, or existing user feedback/analytics"
+      ],
+      "outputs": [
+        "Structured Persona Matrix, Jobs-to-be-Done map, and end-to-end User Journey Map (Markdown/Mermaid)"
+      ],
+      "dependencies": [
+        "None (upstream discovery skill)"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/ui-ux/tm-ci-ux-research/SKILL.md"
+    },
+    {
+      "id": "TM-CI-ART-DIRECTION",
+      "name": "tm-ci-art-direction",
+      "module": "visual-design",
+      "version": "1.0.0",
+      "description": "Establishes non-generic visual direction, mood, lighting, surface language, and aesthetic system for a project.",
+      "triggers": [
+        "art direction",
+        "visual direction",
+        "creative direction",
+        "aesthetic system"
+      ],
+      "inputs": [
+        "Project domain, audience, and brand context (Molavi vs external client)"
+      ],
+      "outputs": [
+        "Art Direction Brief: visual paradigm, color mood, typography voice, and anti-patterns list"
+      ],
+      "dependencies": [
+        "TM-CI-BRAND-DNA"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Inspired by Leonxlnx/taste-skill (MIT) & pbakaus/impeccable (Apache-2.0)",
+      "source": "skills/visual-design/tm-ci-art-direction/SKILL.md"
+    },
+    {
+      "id": "TM-CI-EDITORIAL-VISUAL",
+      "name": "tm-ci-editorial-visual",
+      "module": "visual-design",
+      "version": "1.0.0",
+      "description": "Designs publication-grade editorial covers, technical diagrams, and infographics with clean hierarchy.",
+      "triggers": [
+        "editorial visual",
+        "article cover",
+        "infographic design",
+        "technical diagram"
+      ],
+      "inputs": [
+        "Article topic, key takeaway, and brand context"
+      ],
+      "outputs": [
+        "Structured visual brief + diagram/cover specification with 7-10% safe padding"
+      ],
+      "dependencies": [
+        "TM-CI-MOLAVI-BRAND-CONTEXT"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/visual-design/tm-ci-editorial-visual/SKILL.md"
+    },
+    {
+      "id": "TM-CI-SOCIAL-POSTER",
+      "name": "tm-ci-social-poster",
+      "module": "visual-design",
+      "version": "1.0.0",
+      "description": "Creates multi-platform social media covers, campaign posters, and carousels with consistent visual hierarchy.",
+      "triggers": [
+        "social media design",
+        "marketing poster",
+        "carousel design",
+        "campaign creative"
+      ],
+      "inputs": [
+        "Campaign message, platform aspect ratios (1:1, 4:5, 16:9, 9:16), brand DNA"
+      ],
+      "outputs": [
+        "Platform-adapted layout specs and visual hierarchy templates"
+      ],
+      "dependencies": [
+        "TM-CI-BRAND-DNA"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/visual-design/tm-ci-social-poster/SKILL.md"
+    },
+    {
+      "id": "TM-CI-TYPOGRAPHY-GRID",
+      "name": "tm-ci-typography-grid",
+      "module": "visual-design",
+      "version": "1.0.0",
+      "description": "Designs modular type scales, multilingual font pairings (Latin/Persian/Arabic), and 12-column/bento grid systems.",
+      "triggers": [
+        "typography scale",
+        "font pairing",
+        "grid system",
+        "editorial layout"
+      ],
+      "inputs": [
+        "Target languages (fa/en/tr/az/ar) and viewport targets"
+      ],
+      "outputs": [
+        "CSS/Tailwind typography scale + grid specification with RTL/LTR line-height parity"
+      ],
+      "dependencies": [
+        "TM-CI-ART-DIRECTION"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/visual-design/tm-ci-typography-grid/SKILL.md"
+    },
+    {
+      "id": "TM-CI-CONVERSION-UX",
+      "name": "tm-ci-conversion-ux",
+      "module": "web-design",
+      "version": "1.0.0",
+      "description": "Optimizes visual hierarchy, trust signals, form ergonomics, and CTA clarity without dark patterns.",
+      "triggers": [
+        "conversion ux",
+        "form ux",
+        "cta hierarchy",
+        "trust design"
+      ],
+      "inputs": [
+        "Landing or checkout/signup flow + CRO brief from digital marketing"
+      ],
+      "outputs": [
+        "UX friction fixes, progressive form layout, and accessible CTA hierarchy"
+      ],
+      "dependencies": [
+        "standards/seo-geo-interfaces/SEO-GEO-CREATIVE-INTERFACE.md"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/web-design/tm-ci-conversion-ux/SKILL.md"
+    },
+    {
+      "id": "TM-CI-LANDING-ARCHITECT",
+      "name": "tm-ci-landing-architect",
+      "module": "web-design",
+      "version": "1.0.0",
+      "description": "Architects high-craft, conversion-focused landing pages for Next.js/React/Tailwind while honoring SEO/GEO interfaces.",
+      "triggers": [
+        "landing page design",
+        "website design",
+        "hero section",
+        "saas landing"
+      ],
+      "inputs": [
+        "Product/offer brief + SEO semantic outline (from molavi-digital-marketing if SEO-targeted)"
+      ],
+      "outputs": [
+        "Responsive Next.js/Tailwind section architecture with semantic HTML landmarks"
+      ],
+      "dependencies": [
+        "standards/seo-geo-interfaces/SEO-GEO-CREATIVE-INTERFACE.md"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Compatible with ui-ux-pro-max (MIT) & frontend-design (Apache-2.0)",
+      "source": "skills/web-design/tm-ci-landing-architect/SKILL.md"
+    },
+    {
+      "id": "TM-CI-RESPONSIVE-LAYOUT",
+      "name": "tm-ci-responsive-layout",
+      "module": "web-design",
+      "version": "1.0.0",
+      "description": "Engineers fluid mobile-first, tablet, and desktop layouts using CSS Grid, Flexbox, and container queries.",
+      "triggers": [
+        "responsive design",
+        "mobile-first",
+        "container queries",
+        "breakpoint layout"
+      ],
+      "inputs": [
+        "Target components or page layout"
+      ],
+      "outputs": [
+        "Fluid responsive CSS/Tailwind implementation verified across 375px, 768px, 1280px, 1536px"
+      ],
+      "dependencies": [
+        "TM-CI-TYPOGRAPHY-GRID"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/web-design/tm-ci-responsive-layout/SKILL.md"
+    },
+    {
+      "id": "TM-CI-SAAS-DASHBOARD",
+      "name": "tm-ci-saas-dashboard",
+      "module": "web-design",
+      "version": "1.0.0",
+      "description": "Designs data-dense, scannable SaaS dashboards, admin consoles, and KPI workspaces.",
+      "triggers": [
+        "dashboard design",
+        "saas ui",
+        "admin interface",
+        "kpi workspace"
+      ],
+      "inputs": [
+        "Metrics/entities, user roles, and primary workflows"
+      ],
+      "outputs": [
+        "Dashboard layout spec + React/shadcn component hierarchy + data-table/chart patterns"
+      ],
+      "dependencies": [
+        "TM-CI-UX-ARCHITECTURE"
+      ],
+      "providers": [
+        "provider-independent"
+      ],
+      "compatibility": [
+        "antigravity",
+        "hermes",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "attribution": "Original TM-Creative-Intelligence (MIT)",
+      "source": "skills/web-design/tm-ci-saas-dashboard/SKILL.md"
+    }
+  ]
+}
