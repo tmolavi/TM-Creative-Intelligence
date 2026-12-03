@@ -15,3 +15,11 @@
 - [دليل التثبيت والنشر](INSTALLATION.md)
 
 </div>
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## البنية المعمارية والتكامل في المنظومة
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: طبقة الذكاء الإبداعي والتصميم البصري المعتمدة على عقود مهارات `molavi-agentic-os` وذاكرة `tm-second-brain`.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
