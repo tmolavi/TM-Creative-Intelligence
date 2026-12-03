@@ -98,3 +98,11 @@ All image/vision adapters in `integrations/image-providers/adapters.py` read cre
 ## License
 
 MIT License — see [LICENSE](LICENSE) for full terms and upstream attributions (`anthropics/skills`, `pbakaus/impeccable`, `Leonxlnx/taste-skill`, `nextlevelbuilder/ui-ux-pro-max-skill`).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: Creative, design, and visual intelligence layer consuming `molavi-agentic-os` skill contracts and `tm-second-brain` memory.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

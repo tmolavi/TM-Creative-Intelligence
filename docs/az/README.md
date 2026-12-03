@@ -11,3 +11,11 @@
 ## Əlaqəli Bələdçilər
 - [Memarlıq Bələdçisi](ARCHITECTURE.md)
 - [Quraşdırma və Yerləşdirmə Bələdçisi](INSTALLATION.md)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Memarlıq və Ekosistem İnteqrasiyası
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: `molavi-agentic-os` bacarıq müqavilələrindən və `tm-second-brain` yaddaşından istifadə edən yaradıcı dizayn və vizual zəka qatı.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

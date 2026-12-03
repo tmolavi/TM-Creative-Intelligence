@@ -11,3 +11,11 @@
 ## Next Steps
 - [Architecture Guide](ARCHITECTURE.md)
 - [Installation & Deployment Guide](INSTALLATION.md)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: Creative, design, and visual intelligence layer consuming `molavi-agentic-os` skill contracts and `tm-second-brain` memory.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

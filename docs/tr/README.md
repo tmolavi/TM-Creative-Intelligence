@@ -11,3 +11,11 @@
 ## İlgili Rehberler
 - [Mimari Rehberi](ARCHITECTURE.md)
 - [Kurulum ve Dağıtım Rehberi](INSTALLATION.md)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Mimari ve Ekosistem Entegrasyonu
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: `molavi-agentic-os` beceri sözleşmelerini ve `tm-second-brain` belleğini kullanan yaratıcı tasarım ve görsel zeka katmanı.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
