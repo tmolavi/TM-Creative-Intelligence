@@ -6,7 +6,7 @@
 [![Version](https://img.shields.io/badge/version-1.0.0-emerald.svg)](VERSION)
 [![Skills](https://img.shields.io/badge/canonical%20skills-32-indigo.svg)](#modules)
 
-> **Documentation:** [English](docs/en/README.md) · [فارسی (Persian)](docs/fa/README.md) · [Türkçe (Turkish)](docs/tr/README.md) · [Azərbaycan (Azerbaijani)](docs/az/README.md) · [العربية (Arabic)](docs/ar/README.md)
+> **Documentation:** [English](README.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md) | [العربية](README.ar.md)
 
 ---
 
@@ -94,6 +94,15 @@ All image/vision adapters in `integrations/image-providers/adapters.py` read cre
 - [ROADMAP.md](ROADMAP.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [CHANGELOG.md](CHANGELOG.md)
+
+## AI Models, APIs & Integrations
+
+All image, vision, and LLM adapters in `TM-Creative-Intelligence` are **provider-agnostic** (`GEMINI_API_KEY`, `OPENAI_API_KEY`, `FAL_KEY`, `ANTHROPIC_API_KEY`, `COMFYUI_URL`) with zero hardcoded keys and local ComfyUI/FLUX support. See [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) for the full provider matrix and `.env` configuration templates.
+
+## Related Research & Articles
+
+- **[Creative Intelligence: SEO & GEO Design Integration](https://molavi.pro/notes/creative-intelligence-seo-geo-integration)** — How visual design systems integrate with SEO/GEO without breaking semantic crawlability.
+- **[TM-Creative-Intelligence: Universal Visual Layer](https://molavi.pro/notes/tm-creative-intelligence-universal-layer)** — Architectural overview of the 12-dimension Creative Quality Engine and Anti-Slop Gate.
 
 ## License
 
